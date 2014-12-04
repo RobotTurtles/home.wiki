@@ -39,7 +39,7 @@ Type the following:
 Now you can do one of the following two things:
 
 To tell your turtle to drive forward:
-    m.moveCM(#) where # is the number of seconds (negative for backward)
+     m.moveCM(#) where # is the number of seconds (negative for backward)
 
 To tell your turtle to turn:
-    m.turnDegrees(#) where # is the number of seconds to turn (positive for right, negative for left)
+     m.turnDegrees(#) where # is the number of seconds to turn (positive for right, negative for left)
