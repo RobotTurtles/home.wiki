@@ -12,7 +12,10 @@ Your Raspberry Pi is all ready to go! Whats next? Well, you will need to do the 
 1.  Connect! At this point it will try to connect to the wireless network. Once successfully connected, quit wicd-curses
 1. Type "ifconfig", you should now have the IP address of your turtle!
 
-
+# Updating the auto start section
+## Using cron
+crontab -e
+@reboot python <path to your RunRobot.py>
 ## Naming your turtle (changing the host name)
 
 # Installing Low Level Drivers
