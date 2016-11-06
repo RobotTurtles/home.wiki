@@ -1,3 +1,3 @@
 To install OpenCV from scratch, you'll need to follow this guide:
-http://robertcastle.com/2014/02/installing-opencv-on-a-raspberry-pi/
+http://www.pyimagesearch.com/2016/04/18/install-guide-raspberry-pi-3-raspbian-jessie-opencv-3/
 
