@@ -6,4 +6,5 @@ To set this up from scratch do the following:
 
 1. install hostapd
 `sudo apt-get install hostapd`
-1. 
+1. install dnsmasq
+`sudo apt-get install dnsmasq`
