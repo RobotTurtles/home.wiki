@@ -1,0 +1,9 @@
+The turtles take advantage of the fact that you can make a wifi adapter a "host" to ensure you can always connect to the network.
+
+What we basically do is "attempt" to connect to a configured wifi network, and if it doesn't find it, automatically create a "turtle" network. These instructions were adapted from this answer on Stack Overflow: http://raspberrypi.stackexchange.com/questions/44184/switch-between-ap-and-client-mode/44189#44189
+
+To set this up from scratch do the following:
+
+1. install hostapd
+`sudo apt-get install hostapd`
+1. 
