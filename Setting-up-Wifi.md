@@ -8,3 +8,5 @@ To set this up from scratch do the following:
 `sudo apt-get install hostapd`
 1. install dnsmasq
 `sudo apt-get install isc-dhcp-server`
+
+Disable and stop the hostapd, dhcp, and wpa_supplicant 
