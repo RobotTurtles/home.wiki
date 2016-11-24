@@ -15,6 +15,8 @@ What we basically do is "attempt" to connect to a configured wifi network, and i
 
     systemctl disable hostapd.service
     systemctl disable isc-dhcp-server.service
+    systemctl disable wpa_supplicant.service
 
     systemctl stop hostapd.service
     systemctl stop isc-dhcp-server.service
+    systemctl stop wpa_supplicant.service
